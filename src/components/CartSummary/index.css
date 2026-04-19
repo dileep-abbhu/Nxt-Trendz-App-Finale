@@ -1,0 +1,73 @@
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 10px;
+}
+
+.order-total-label {
+  color: #616e7c;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.order-total-value {
+  color: #171f46;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 0px;
+  margin-bottom: 8px;
+}
+
+.total-items {
+  color: #616e7c;
+  font-family: 'Roboto';
+  font-size: 16px;
+  margin-top: 8px;
+  margin-bottom: 32px;
+}
+
+.checkout-btn {
+  color: #ffffff;
+  background-color: #0b69ff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-summary-container {
+    align-self: flex-end;
+    width: 40%;
+  }
+
+  .order-total-label {
+    font-size: 24px;
+  }
+
+  .order-total-value {
+    font-size: 32px;
+  }
+
+  .total-items {
+    font-size: 20px;
+  }
+
+  .checkout-btn {
+    font-size: 16px;
+    width: 250px;
+    align-self: flex-end;
+  }
+}
